@@ -1,16 +1,18 @@
-## Hi there 👋
+# Vanessa Saddi
 
-<!--
-**nessasaddi/nessasaddi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative technologist building brand systems + autonomous infrastructure.
 
-Here are some ideas to get you started:
+Founder of **Cherry Pi** — a solo-operated creative technology studio.
+Strategy, identity, content systems, and the automation layer that runs them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I build:**
+- Production web applications (Next.js, React, TypeScript, Tailwind)
+- - Autonomous content pipelines — brand context in, scheduled content out
+  - - Custom AI tooling — 90+ purpose-built tools for brand operations
+    - - Full-stack brand systems from strategy through code
+     
+      - **Currently:**
+      - - Shipping infrastructure at [cherrypi.world](https://cherrypi.world)
+        - - Building in public on [LinkedIn](https://linkedin.com/company/cherrypi)
+         
+          - Based in California · hello@cherrypi.world
