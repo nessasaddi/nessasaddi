@@ -1,9 +1,6 @@
 # Vanessa Saddi
 
-Creative technologist building brand systems + autonomous infrastructure.
-
-Founder of **Cherry Pi** — a solo-operated creative technology studio.
-Strategy, identity, content systems, and the automation layer that runs them.
+Designing brand systems + autonomous infrastructure.
 
 **What I build:**
 - Production web applications (Next.js, React, TypeScript, Tailwind)
